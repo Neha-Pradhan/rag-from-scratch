@@ -76,6 +76,7 @@ networkx==3.6.1
 numpy==2.4.6
 oauthlib==4.0.1
 olefile==0.47
+ollama==0.6.5
 omegaconf==2.4.0
 onnxruntime==1.32.0
 opencv-python-headless==5.1.0.95
